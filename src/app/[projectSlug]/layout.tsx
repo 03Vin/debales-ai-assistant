@@ -9,7 +9,7 @@ export default function ProjectLayout({
   params,
 }: {
   children: React.ReactNode;
-  params: { projectSlug: string };
+  params: Promise<{ projectSlug: string }>;
 }) {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
