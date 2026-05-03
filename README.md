@@ -9,6 +9,12 @@
 
 <br/>
 
+<div align="center">
+  <h3>🌍 <a href="https://debales-ai-assistant-blue.vercel.app" target="_blank"><strong>Live Demo Available Here</strong></a></h3>
+</div>
+
+<br/>
+
 Debales AI Assistant is a highly scalable, multi-tenant AI platform built with a strictly layered architecture. It demonstrates engineering maturity by decoupling business logic from routing, strictly enforcing role-based access control (RBAC), and utilizing configuration-driven UI patterns.
 
 ## 🚀 Key Features
